@@ -28,7 +28,7 @@ services:
     user: "1000:1000"  # Change to match your user's UID:GID (99:99 on Unraid)
 
   libretranslate:
-    image: libretranslate/libretranslate:latest
+    image: libretranslate/libretranslate:latest@sha256:574fab6269a37f6a9b58700033186c5d8246bed5a223c4481b687bf5f9ab0ef0
     container_name: libretranslate
     restart: unless-stopped
     ports:
